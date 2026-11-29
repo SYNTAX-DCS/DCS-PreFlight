@@ -46,20 +46,20 @@ graphics card, with the reason on hover.
 
 ## Download
 
-Grab `DCS-PreFlight-0.17.1.exe` from the [Releases](../../releases) page. It is about 62 MB
+Grab `DCS-PreFlight-0.17.2.exe` from the [Releases](../../releases) page. It is about 62 MB
 because everything it needs is inside it. There is nothing to install and nothing to
 configure. Put it anywhere you like and run it.
 
-SHA-256 of the 0.17.1 build:
+SHA-256 of the 0.17.2 build:
 
 ```
-fc38dd3a746455ef854d457d6ec1f2cbb511f470d876b28176d59319696b1563
+8801d47c56d19e3617b7c24145318d2e357e8aa1d7bf8d27ee018eff3c334eee
 ```
 
 Check it before you run it if you like:
 
 ```powershell
-Get-FileHash .\DCS-PreFlight-0.17.1.exe -Algorithm SHA256
+Get-FileHash .\DCS-PreFlight-0.17.2.exe -Algorithm SHA256
 ```
 
 ### Windows will warn you the first time
