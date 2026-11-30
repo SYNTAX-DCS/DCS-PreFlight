@@ -25,6 +25,13 @@ straight on into starting, so a single press is the whole pre-flight.
 It will also clear DCS's shader cache, which is the usual fix after a DCS update. It tells
 you what it will delete and that the next flight will load slowly, before anything goes.
 
+And it can empty DCS's VR hangar: the aircraft and backdrop DCS loads for its VR main menu,
+which you look at for a few seconds on the way to flying. Emptying it gets you to the menu
+quicker and leaves more video memory free before a mission loads. It asks for administrator
+once, because DCS keeps that scene inside its own install folder, and it saves DCS's own file
+first so you can put it back whenever you like. Be clear about what this is: it changes the
+menu, not the flight, and it will not give you frames in the air.
+
 **After you fly.** Leave recording on and it measures each flight by itself: it starts when
 DCS starts, stops when DCS closes, and samples every ten seconds. Afterwards it tells you
 whether your processor or your graphics card was the limit, because the answer changes which
@@ -46,20 +53,20 @@ graphics card, with the reason on hover.
 
 ## Download
 
-Grab `DCS-PreFlight-0.17.2.exe` from the [Releases](../../releases) page. It is about 62 MB
+Grab `DCS-PreFlight-0.18.0.exe` from the [Releases](../../releases) page. It is about 62 MB
 because everything it needs is inside it. There is nothing to install and nothing to
 configure. Put it anywhere you like and run it.
 
-SHA-256 of the 0.17.2 build:
+SHA-256 of the 0.18.0 build:
 
 ```
-8801d47c56d19e3617b7c24145318d2e357e8aa1d7bf8d27ee018eff3c334eee
+c50c2cccf39485c73010949b4c315305596c8e04122ae9a0486434eb3e7e6d85
 ```
 
 Check it before you run it if you like:
 
 ```powershell
-Get-FileHash .\DCS-PreFlight-0.17.2.exe -Algorithm SHA256
+Get-FileHash .\DCS-PreFlight-0.18.0.exe -Algorithm SHA256
 ```
 
 ### Windows will warn you the first time
